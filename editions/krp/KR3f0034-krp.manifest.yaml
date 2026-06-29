@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR3f0034/krp/v1
+canonical_location: https://kanripo.org/bkk/KR3f0034/krp/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 數術記遺
+  date: '2015-08-24 23:10:31.204472'
+  source:
+    repository: kanripo
+    path: KR3f0034
+  base_edition: WYG
+  edition:
+    short: krp
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0034_000-krp.yaml, hash: 'sha256:da18f5590d24b83b15604239f3dc7c494979bcee1262cd82f01574537e7f5c72'}
+  - {seq: 1, filename: KR3f0034_001-krp.yaml, hash: 'sha256:82544cbba30a7e19d98e528016d7ed310c5c2af4256e2e927cc49daf1b629fc6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0034_000-krp.markers.yaml, hash: 'sha256:90fdad1a8c05797adbbf05df36ed5fd8bd88b4814ba2202546ec0f68879e9795'}
+  - {seq: 1, role: markers, filename: assets/KR3f0034_001-krp.markers.yaml, hash: 'sha256:d0eb381e06eeb7c2e8877a5de5c782f133b3cbb46c68a164110cbef09de041d5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0034_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 846
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3f0034_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4657
+  label: 數術記遺
+  type: section
+  level: 1
+hash: sha256:1bcf393747aca47f36a09ae8e8497fda3f09357dc55c94f1562454502c29a393
